@@ -52,5 +52,17 @@
     "src": "9.png",
     "type": "image",
     "preview": "9.preview.jpg"
+  },
+  {
+    "index": 10,
+    "src": "10.mp4",
+    "type": "video",
+    "preview": "10.preview.jpg"
+  },
+  {
+    "index": 11,
+    "src": "11.mp4",
+    "type": "video",
+    "preview": "11.preview.jpg"
   }
 ]
