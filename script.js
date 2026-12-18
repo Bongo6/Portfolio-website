@@ -202,7 +202,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
     const manifest = await loadManifest(folder);
     if (manifest) {
-      const withPreview = manifest.filter((m) => m.preview);
+      const withPreview = manifest.filter((m) => m.preview && m.card !== false);
       if (withPreview.length) {
         return withPreview.map((m) => ({ index: m.index, src: `${folder}/${m.preview}`, type: 'image' }));
       }

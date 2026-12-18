@@ -19,3 +19,6 @@ HOW TO ADD A WORK (media folders)
 Hide a work:   put a file called "skip folder.txt" in its folder.
 Program logos: update.bat downloads them; to use your own, put e.g.
                icons\touchdesigner.png in the icons folder.
+
+Card preview: put a file called preview.txt in the folder with the numbers
+              the card should show, e.g.  3, 4, 17, 18  (then run update.bat).

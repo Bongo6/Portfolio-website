@@ -191,6 +191,16 @@ def build_media_folder(folder, content):
         old_order = []
     items.sort(key=lambda it: (old_order.index(it["index"]) if it["index"] in old_order else len(old_order), it["index"]))
 
+    # preview.txt (optional): which numbers the card in the ring shows, e.g.
+    # "3, 4, 17, 18". Everything else still shows when the card is opened.
+    card_file = folder / "preview.txt"
+    if card_file.exists():
+        wanted = {int(n) for n in re.findall(r"\d+", card_file.read_text(encoding="utf-8", errors="ignore"))}
+        if wanted:
+            for it in items:
+                if it["index"] not in wanted:
+                    it["card"] = False
+
     manifest = [{k: v for k, v in item.items() if v is not None} for item in items]
     write_if_changed(folder / "manifest.json", json.dumps(manifest, indent=2) + "\n")
 

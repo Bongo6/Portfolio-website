@@ -64,5 +64,35 @@
     "src": "11.mp4",
     "type": "video",
     "preview": "11.preview.jpg"
+  },
+  {
+    "index": 12,
+    "src": "_web/12.jpg",
+    "type": "image",
+    "preview": "12.preview.jpg"
+  },
+  {
+    "index": 13,
+    "src": "_web/13.jpg",
+    "type": "image",
+    "preview": "13.preview.jpg"
+  },
+  {
+    "index": 14,
+    "src": "_web/14.jpg",
+    "type": "image",
+    "preview": "14.preview.jpg"
+  },
+  {
+    "index": 15,
+    "src": "_web/15.jpg",
+    "type": "image",
+    "preview": "15.preview.jpg"
+  },
+  {
+    "index": 16,
+    "src": "_web/16.jpg",
+    "type": "image",
+    "preview": "16.preview.jpg"
   }
 ]
